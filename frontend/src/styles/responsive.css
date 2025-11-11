@@ -1,0 +1,25 @@
+@media (max-width: 1200px) {
+  .container {
+    max-width: 970px;
+  }
+}
+
+/* Tablet and below */
+@media (max-width: 991px) {
+  .container {
+    max-width: 750px;
+  }
+  .navbar-user { display: none; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    max-width: 95vw !important;
+    padding-left: 1vw;
+    padding-right: 1vw;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+}

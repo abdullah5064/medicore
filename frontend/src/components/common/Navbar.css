@@ -1,0 +1,33 @@
+.navbar-custom {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+}
+
+.brand-icon {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0066cc !important;
+}
+
+.navbar-user {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+body.dark-mode .navbar-user {
+  color: #bbb;
+}
+
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+  .navbar-user {
+    display: none;
+  }
+}

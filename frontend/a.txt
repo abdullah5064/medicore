@@ -1,0 +1,24 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 00000001 5825:964D
+F:\HOSPITAL\MEDICORE\FRONTEND\SRC
+³   App.css
+³   App.jsx
+³   index.css
+³   main.jsx
+³   
+ÃÄÄÄassets
+³       react.svg
+³       
+ÀÄÄÄcomponents
+    ³   doctor
+    ³   
+    ÃÄÄÄadmin
+    ÃÄÄÄauth
+    ³       Login.jsx
+    ³       Register.jsx
+    ³       
+    ÃÄÄÄcommon
+    ³       Navbar.jsx
+    ³       
+    ÃÄÄÄlab
+    ÀÄÄÄpatient
