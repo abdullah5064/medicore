@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "30"))
     
     # CORS Configuration
-    cors_origins: List[str] = ["http://localhost:5173", "http://localhost:3000"]
+    cors_origins: List[str] = ["*"]
     
     # Hospital Email Domains (for doctor verification)
     hospital_email_domains: List[str] = ["hospital.com", "medicalcenter.org"]

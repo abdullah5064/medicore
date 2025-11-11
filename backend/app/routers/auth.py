@@ -9,7 +9,7 @@ from pydantic import BaseModel, EmailStr, field_validator
 from datetime import datetime, timedelta
 from typing import Optional
 from app.database import get_database
-from app.utils.security import hash_password, verify_password, create_access_token, decode_token
+from app.utils.security import hash_password, verify_password, create_access_token, decode_access_token
 from bson import ObjectId
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
@@ -64,7 +64,7 @@ async def get_current_user(token: str = Depends(oauth2_scheme), db = Depends(get
         headers={"WWW-Authenticate": "Bearer"},
     )
     try:
-        payload = decode_token(token)
+        payload = decode_access_token(token)
         email = payload.get("sub")
         if email is None:
             raise credentials_exception

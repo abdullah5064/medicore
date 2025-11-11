@@ -34,7 +34,7 @@ app = FastAPI(
     lifespan=lifespan
 )
 
-# Add CORS middleware
+# Add CORS middleware FIRST (before routers)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,

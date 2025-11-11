@@ -3,7 +3,7 @@ Smart Patient Search with Role-Based Access
 """
 from fastapi import APIRouter, HTTPException, Depends, Query
 from app.database import get_database
-from app.utils.security import get_current_user
+from app.routers.auth import get_current_user
 from typing import Optional
 from datetime import datetime, timedelta
 
