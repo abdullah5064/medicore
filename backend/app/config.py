@@ -1,5 +1,5 @@
 """
-Backend/app/config.py
+File Location: backend/app/config.py
 Configuration settings using Pydantic Settings
 """
 

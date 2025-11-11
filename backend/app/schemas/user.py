@@ -1,5 +1,5 @@
 """
-Backend/app/schemas/user.py
+File Location: backend/app/schemas/user.py
 Pydantic schemas for User registration and login
 """
 

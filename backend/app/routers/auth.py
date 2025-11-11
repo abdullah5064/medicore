@@ -1,5 +1,5 @@
 """
-Backend/app/routers/auth.py
+File Location: backend/app/routers/auth.py
 Complete authentication with password validation, JWT tokens, and role-based access
 """
 

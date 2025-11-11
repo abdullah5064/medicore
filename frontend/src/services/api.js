@@ -1,4 +1,5 @@
 import axios from 'axios';
+// File Location: frontend/src/services/api.js
 
 // Dynamically read API URL from .env file
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";

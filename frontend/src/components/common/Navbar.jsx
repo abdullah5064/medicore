@@ -1,4 +1,4 @@
-// Frontend/src/components/common/Navbar.jsx
+// File Location: frontend/src/components/common/Navbar.jsx
 import React from 'react';
 import { Navbar, Nav, Container, Button } from 'react-bootstrap';
 import { useAuth } from '../../contexts/AuthContext';

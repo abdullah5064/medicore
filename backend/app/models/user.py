@@ -1,5 +1,5 @@
 """
-Backend/app/models/user.py
+File Location: backend/app/models/user.py
 User model for MongoDB
 """
 

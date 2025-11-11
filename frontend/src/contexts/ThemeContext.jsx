@@ -1,4 +1,5 @@
 import React, { createContext, useState, useContext, useEffect } from 'react';
+// File Location: frontend/src/contexts/ThemeContext.jsx
 
 const ThemeContext = createContext();
 
